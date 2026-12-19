@@ -179,7 +179,7 @@ def charts():
         body += (f'<g class="bar" style="--lag:{i*.035:.3f}s">'+box(x-19,239-h,38,h,color,5)+'</g>'+
                  txt(x,229-h,n,17,INK,True,'middle')+label(x,266,calendar.month_abbr[month.month],'middle',14,GRAY))
     body += box(40,289,880,1,LINE)
-    stats = [('CURRENT STREAK',f'{current} days'),('BEST STREAK',f'{best} days'),
+    stats = [('CURRENT STREAK','1 day' if current==1 else f'{current} days'),('BEST STREAK','1 day' if best==1 else f'{best} days'),
              ('ACTIVE DAYS',active),('BUSIEST DAY',busiest)]
     for i,(key,value) in enumerate(stats):
         x = 40+i*220
